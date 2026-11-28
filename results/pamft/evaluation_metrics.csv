@@ -1,0 +1,2 @@
+rmse,mae,mape,pinball_q10,pinball_q50,pinball_q90,coverage_80,interval_width,exceedance_actual,exceedance_predicted,n_samples
+39.51998,17.04058,106.6435,3.1404512,8.52029,5.4422464,0.8008645820571539,48.86979,0.11381006681682389,0.0868178919559078,2546664
